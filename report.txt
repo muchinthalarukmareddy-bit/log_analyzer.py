@@ -1,0 +1,18 @@
+INTRUSION DETECTION REPORT
+=============================================
+Total failed attempts: 6
+Invalid log entries: 0
+
+SUSPICIOUS IP ANALYSIS
+
+IP Address: 192.168.1.50
+Failed attempts: 5
+Threat level: HIGH
+First attempt: 2026-12-14 10:01
+Last attempt: 2026-12-14 10:05
+
+IP Address: 192.168.1.60
+Failed attempts: 1
+Threat level: LOW
+First attempt: 2026-12-14 10:06
+Last attempt: 2026-12-14 10:06
